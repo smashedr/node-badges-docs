@@ -10,7 +10,7 @@
     "prettier:write": "npx prettier --write ."
   },
   "dependencies": {
-    "@catppuccin/vitepress": "^0.1.2",
+    "@catppuccin/vitepress": "^0.1.4",
     "vitepress": "^1.6.4"
   },
   "devDependencies": {
